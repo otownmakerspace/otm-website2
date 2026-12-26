@@ -83,7 +83,7 @@
     <div class="flex flex-col gap-4 xl:hidden">
 
       <!-- Mobile Hero: value proposition above the fold, page h1 on mobile -->
-      {{ $heroImg := resources.Get "images/bento/weld.png" }}
+      {{ $heroImg := resources.Get "images/gallery/11_busy_workshop.jpg" }}
       {{ $hero := $heroImg.Resize "800x webp q85" }}
       <div class="relative h-72 overflow-hidden rounded-[10px]">
         <img src="{{ $hero.RelPermalink }}" alt="{{ i18n "hero_image_alt" }}" fetchpriority="high" class="absolute inset-0 h-full w-full object-cover">
