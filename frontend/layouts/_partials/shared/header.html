@@ -200,25 +200,7 @@
           </div>
           {{/* Settings */}}
           {{ partial "shared/settings" . }}
-          {{/* Join Us dropdown (click to open; see dropdown controller below) */}}
-          <div class="relative" data-dd>
-            <button type="button" data-dd-toggle aria-haspopup="true" aria-expanded="false" class="bg-secondary hover:bg-secondary-2 rounded-[10px] px-4 py-2 text-white text-sm font-medium inline-flex items-center gap-2 cursor-pointer transition-colors duration-200">
-              {{ i18n "join_us" }}
-              <svg class="h-3.5 w-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
-              </svg>
-            </button>
-            <div data-dd-panel class="invisible opacity-0 transition-all duration-200 absolute right-0 top-full pt-2 z-50">
-              <div class="bg-surface rounded-[10px] border border-gray-200 shadow-lg py-2 w-48">
-                <a href="{{ $signinHref }}" class="flex items-center gap-2 px-4 py-2 text-sm text-secondary hover:bg-primary hover:text-accent duration-200">
-                  <i class="fa-solid fa-right-to-bracket w-4 text-center"></i> {{ i18n "sign_in" }}
-                </a>
-                <a href="{{ $signupHref }}" class="flex items-center gap-2 px-4 py-2 text-sm text-secondary hover:bg-primary hover:text-accent duration-200">
-                  <i class="fa-solid fa-user-plus w-4 text-center"></i> {{ i18n "sign_up" }}
-                </a>
-              </div>
-            </div>
-          </div>
+          {{ partial "shared/join-us-dropdown.html" (dict "signinHref" $signinHref "signupHref" $signupHref "opens" "below") }}
         </div>
       </div>
 
@@ -379,10 +361,7 @@
           {{/* Settings */}}
           {{ partial "shared/settings" . }}
         </div>
-        {{/* Join Us */}}
-        <a href="{{ $signupHref }}" class="bg-secondary hover:bg-secondary-2 rounded-[10px] px-4 py-2 text-white text-sm font-medium transition-colors duration-200">
-          {{ i18n "join_us" }}
-        </a>
+        {{ partial "shared/join-us-dropdown.html" (dict "signinHref" $signinHref "signupHref" $signupHref "opens" "above") }}
       </div>
     </div>
   </div>
