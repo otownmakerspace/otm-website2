@@ -45,14 +45,23 @@ other = "Medlemskaber"
 other = "Bliv en del af vores kreative rum"
 
 # ── Footer ──
-[quick_links]
-other = "Genveje"
+[pages]
+other = "Sider"
 
 [contact]
 other = "Kontakt"
 
-[website_by]
-other = "Hjemmeside af"
+[footer_address]
+other = "Adresse"
+
+[footer_email]
+other = "E-mail"
+
+[all_rights_reserved]
+other = "Alle rettigheder forbeholdes."
+
+[credits]
+other = "Krediteringer"
 
 [member_access_247]
 other = "Medlemsadgang 24/7"

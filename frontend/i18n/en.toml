@@ -45,14 +45,23 @@ other = "Memberships"
 other = "Join our creative space"
 
 # ── Footer ──
-[quick_links]
-other = "Quick Links"
+[pages]
+other = "Pages"
 
 [contact]
 other = "Contact"
 
-[website_by]
-other = "Website by"
+[footer_address]
+other = "Address"
+
+[footer_email]
+other = "Email"
+
+[all_rights_reserved]
+other = "All rights reserved."
+
+[credits]
+other = "Credits"
 
 [member_access_247]
 other = "Member access 24/7"

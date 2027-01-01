@@ -1,7 +1,7 @@
 <footer class="bg-primary py-16">
   <div class="container mx-auto px-4">
     <div class="mb-8 grid gap-8 xl:grid-cols-12">
-      <div class="flex flex-col items-center gap-4 xl:col-span-4 xl:items-start">
+      <div class="flex flex-col items-center gap-4 xl:col-span-3 xl:items-start">
         <a class="flex items-center gap-2" href="{{ site.BaseURL }}">
           {{ with site.Params.logo }}
           {{/* See header.html for why this is inlined rather than <img src=>. */}}
@@ -19,50 +19,25 @@
           {{ end }}
         </a>
         <p class="text-center text-sm xl:text-start">{{ site.Params.description }}</p>
-        {{ with .Site.Params.social }}
-          <ul class="flex gap-4">
-            {{ with .facebook }}
-              <li class="bg-accent/20 text-secondary flex size-8 items-center justify-center rounded-full">
-                <a href="{{ . }}" aria-label="Facebook">
-                  <i class="fa-brands fa-facebook-f"></i>
-                </a>
-              </li>
-            {{ end }}
-            {{ with .instagram }}
-              <li class="bg-accent/20 text-secondary flex size-8 items-center justify-center rounded-full">
-                <a href="{{ . }}" aria-label="Instagram">
-                  <i class="fa-brands fa-instagram"></i>
-                </a>
-              </li>
-            {{ end }}
-            {{ with .discord }}
-              <li class="bg-accent/20 text-secondary flex size-8 items-center justify-center rounded-full">
-                <a href="{{ . }}" aria-label="Discord">
-                  <i class="fa-brands fa-discord"></i>
-                </a>
-              </li>
-            {{ end }}
-          </ul>
-        {{ end }}
       </div>
-      <div class="xl:col-span-2">
-        <h2 class="text-secondary mb-2 text-center text-lg font-bold xl:text-start">{{ i18n "quick_links" }}</h2>
-        <ul class="flex flex-col gap-1 text-sm">
+      <div class="xl:col-span-4">
+        <h2 class="text-secondary mb-2 text-center text-lg font-bold xl:text-start">{{ i18n "pages" }}</h2>
+        <ul class="columns-2 gap-x-6 text-sm xl:columns-3">
           {{ range .Site.Menus.footer }}
-            <li class="text-center xl:text-start">
+            <li class="mb-1 break-inside-avoid text-center xl:text-start">
               <a class="hover:text-accent" href="{{ .URL | relLangURL }}">{{ .Name }}</a>
             </li>
           {{ end }}
         </ul>
       </div>
-      <div class="xl:col-span-6">
+      <div class="xl:col-span-3">
         <h2 class="text-secondary mb-2 text-center text-lg font-bold xl:text-start">{{ i18n "contact" }}</h2>
         <ul class="flex flex-col gap-1 text-sm">
           {{ range .Site.Params.location }}
             <li class="text-center xl:text-start">
               <a href="https://www.google.com/maps/search/?api=1&query={{ . | urlquery }}" target="_blank" rel="noopener" class="hover:text-accent inline-flex items-center gap-1.5">
-                <i class="fa-solid fa-location-dot shrink-0"></i>
-                {{ . }}
+                <i class="fa-solid fa-location-dot fa-fw shrink-0"></i>
+                {{ i18n "footer_address" }}
               </a>
             </li>
           {{ end }}
@@ -75,21 +50,71 @@
           {{ end }}
           <li class="text-center xl:text-start">
             <a href="mailto:{{ $contact }}" class="hover:text-accent inline-flex items-center gap-1.5">
-              <i class="fa-regular fa-envelope shrink-0"></i>
-              {{ $contact }}
+              <i class="fa-regular fa-envelope fa-fw shrink-0"></i>
+              {{ i18n "footer_email" }}
             </a>
           </li>
+          {{ with site.Params.social.facebook }}
+            <li class="text-center xl:text-start">
+              <a href="{{ . }}" target="_blank" rel="noopener" class="hover:text-accent inline-flex items-center gap-1.5">
+                <i class="fa-brands fa-facebook-f fa-fw shrink-0"></i>
+                Facebook
+              </a>
+            </li>
+          {{ end }}
+          {{ with site.Params.social.instagram }}
+            <li class="text-center xl:text-start">
+              <a href="{{ . }}" target="_blank" rel="noopener" class="hover:text-accent inline-flex items-center gap-1.5">
+                <i class="fa-brands fa-instagram fa-fw shrink-0"></i>
+                Instagram
+              </a>
+            </li>
+          {{ end }}
+          {{ with site.Params.social.discord }}
+            <li class="text-center xl:text-start">
+              <a href="{{ . }}" target="_blank" rel="noopener" class="hover:text-accent inline-flex items-center gap-1.5">
+                <i class="fa-brands fa-discord fa-fw shrink-0"></i>
+                Discord
+              </a>
+            </li>
+          {{ end }}
+        </ul>
+      </div>
+      <div class="xl:col-span-2">
+        <h2 class="text-secondary mb-2 text-center text-lg font-bold xl:text-start">{{ i18n "credits" }}</h2>
+        {{ $credits := site.Params.credits }}
+        {{ if not $credits }}
+          {{ errorf "params.credits is unset in hugo.toml — the site footer has no credits to list" }}
+        {{ end }}
+        <ul class="flex flex-col gap-1 text-sm">
+          {{ range $credits }}
+            <li class="text-center xl:text-start">
+              <a class="hover:text-accent inline-flex items-center gap-1.5" href="{{ .url }}" rel="author">
+                <i class="fa-solid fa-link fa-fw shrink-0"></i>
+                {{ .name }}
+              </a>
+            </li>
+          {{ end }}
         </ul>
       </div>
     </div>
-    <div class="text-center text-sm">
-      {{ with .Site.Params.copyright }}
-        <p>{{ . }}</p>
-      {{ end }}
-      <p>
-        {{ i18n "website_by" }}
-        <a class="hover:text-accent" href="https://olaru.dk/" rel="author">Iustinian Olaru</a>
-      </p>
+    {{ $owner := site.Params.siteName }}
+    {{ if not $owner }}
+      {{ errorf "params.siteName is unset in hugo.toml — the site footer has no copyright holder" }}
+    {{ end }}
+    {{ $legalLinks := site.Menus.legal }}
+    {{ if not $legalLinks }}
+      {{ errorf "menus.legal is empty for language %q in hugo.toml — the site footer has no privacy or terms links" site.Language.Lang }}
+    {{ end }}
+    <div class="border-secondary/20 flex flex-col items-center gap-2 border-t pt-6 text-sm xl:flex-row xl:justify-between">
+      <p class="text-center xl:text-start">© {{ now.Year }} {{ $owner }}. {{ i18n "all_rights_reserved" }}</p>
+      <ul class="flex flex-wrap justify-center gap-x-6 gap-y-1">
+        {{ range $legalLinks }}
+          <li>
+            <a class="hover:text-accent" href="{{ .URL | relLangURL }}">{{ .Name }}</a>
+          </li>
+        {{ end }}
+      </ul>
     </div>
   </div>
 </footer>
