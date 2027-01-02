@@ -9,7 +9,7 @@ other = "Luk navigation"
 other = "Kom i gang"
 
 [work_areas]
-other = "Arbejdsområder"
+other = "Værksteder"
 
 [legal_documents]
 other = "Juridiske dokumenter"
@@ -468,7 +468,7 @@ other = "Vores lokation"
 other = "Hovedområde"
 
 [vt_work_areas]
-other = "Arbejdsområder"
+other = "Værksteder"
 
 [vt_utilities]
 other = "Faciliteter"

@@ -7,7 +7,7 @@ Hvis du er ny i makerspacet og gerne vil forstå, hvordan du bliver en del af f�
 
 ## 1. Bliv fortrolig med makerspacet
 
-Gennemse vores hjemmeside for at lære, hvad makerspacet tilbyder. Besøg sektionen [Arbejdsområder](/da/work-areas/) for at se de forskellige værktøjer, fysiske arbejdsborde og specialiserede områder, der er tilgængelige. Dette trin hjælper dig med at forstå, hvad du kan arbejde med, og om rummet passer til dine behov.
+Gennemse vores hjemmeside for at lære, hvad makerspacet tilbyder. Besøg sektionen [Værksteder](/da/work-areas/) for at se de forskellige værktøjer, fysiske arbejdsborde og specialiserede områder, der er tilgængelige. Dette trin hjælper dig med at forstå, hvad du kan arbejde med, og om rummet passer til dine behov.
 
 ## 2. Kend reglerne (**Vigtigt**)
 
