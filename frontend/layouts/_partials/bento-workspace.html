@@ -40,9 +40,9 @@
       <!-- Main Text Block -->
       <div class="col-span-8 row-span-5 flex flex-col items-center justify-center rounded-[10px] bg-surface p-8 text-center shadow-lg">
         <h1 class="mb-6 font-secondary text-4xl font-bold text-secondary xl:text-5xl">{{ i18n "your_very_own_makerspace" }}</h1>
-        <a href="{{ "/work-areas/" | relLangURL }}" class="bg-accent hover:bg-accent-2 rounded-[10px] px-8 py-3 font-medium text-white transition-colors duration-300">
-          {{ i18n "explore_space" }}
-        </a>
+        <div class="w-full max-w-lg">
+          {{ partial "section-jumps.html" . }}
+        </div>
       </div>
 
       <!-- Woodwork -->
@@ -97,6 +97,8 @@
         </div>
       </div>
 
+      {{ partial "section-jumps.html" . }}
+
       <!-- Work area tiles: same photos and bottom-left label grammar as the desktop bento -->
       <div class="grid grid-cols-2 gap-3">
         {{ $areas := slice
@@ -117,11 +119,6 @@
         </a>
         {{ end }}
       </div>
-
-      <!-- CTA advances the funnel — the tiles already cover exploration -->
-      <a href="{{ "/getting-started/" | relLangURL }}" class="bg-accent active:bg-accent-2 block rounded-[10px] px-6 py-4 text-center font-secondary font-semibold text-white shadow-sm transition-colors">
-        {{ i18n "getting_started" }}
-      </a>
 
     </div>
 

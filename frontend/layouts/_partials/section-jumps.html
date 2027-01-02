@@ -1,0 +1,13 @@
+{{ $whatIs := dict "anchor" "what-is-a-makerspace" "icon" "circle-question" "label" "jump_what_is" }}
+{{ $whatCanIDo := dict "anchor" "what-can-i-do" "icon" "screwdriver-wrench" "label" "jump_what_can_i_do" }}
+{{ $whoCanJoin := dict "anchor" "who-can-join" "icon" "user-check" "label" "jump_who_can_join" }}
+{{ $howToJoin := dict "anchor" "how-do-i-join" "icon" "door-open" "label" "jump_how_do_i_join" }}
+{{ $jumps := slice $whatIs $whatCanIDo $whoCanJoin $howToJoin }}
+<nav aria-label="{{ i18n "jump_nav_label" }}" class="grid grid-cols-2 gap-3">
+  {{ range $jumps }}
+    <a href="#{{ .anchor }}" class="bg-accent hover:bg-accent-2 active:bg-accent-2 flex items-center justify-center gap-2 rounded-[10px] px-4 py-3 text-center font-secondary text-sm font-semibold text-white shadow-sm transition-colors duration-300 xl:text-base">
+      <i class="fa-solid fa-{{ .icon }}"></i>
+      <span>{{ i18n .label }}</span>
+    </a>
+  {{ end }}
+</nav>

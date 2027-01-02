@@ -91,8 +91,20 @@ other = "Fuld adgang til værkstedet"
 [supportive_community]
 other = "Et støttende fællesskab"
 
-[explore_space]
-other = "Udforsk rummet"
+[jump_nav_label]
+other = "Hop til et spørgsmål"
+
+[jump_what_is]
+other = "Hvad er det?"
+
+[jump_what_can_i_do]
+other = "Hvad kan jeg lave?"
+
+[jump_who_can_join]
+other = "Hvem kan blive medlem?"
+
+[jump_how_do_i_join]
+other = "Hvordan bliver jeg medlem?"
 
 [3d_print]
 other = "3D Print"
