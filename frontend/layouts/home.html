@@ -8,27 +8,12 @@
     <h2 class="text-secondary mb-6 text-center font-secondary text-3xl font-bold xl:text-5xl">{{ i18n "what_is_a_makerspace" }}</h2>
     <p class="mx-auto mb-12 max-w-3xl text-center text-lg text-gray-dark xl:text-xl">{{ i18n "what_is_a_makerspace_desc" }}</p>
     <div class="grid gap-8 xl:grid-cols-3">
-      <div class="flex flex-col items-center text-center rounded-[10px] bg-surface p-8 shadow-sm">
-        <div class="mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-accent/10">
-          <i class="fa-solid fa-warehouse text-accent text-2xl"></i>
-        </div>
-        <h3 class="text-secondary mb-3 font-secondary text-xl font-bold">{{ i18n "makerspace_shared_workshop" }}</h3>
-        <p class="text-gray-dark">{{ i18n "makerspace_shared_workshop_desc" }}</p>
-      </div>
-      <div class="flex flex-col items-center text-center rounded-[10px] bg-surface p-8 shadow-sm">
-        <div class="mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-accent/10">
-          <i class="fa-solid fa-gears text-accent text-2xl"></i>
-        </div>
-        <h3 class="text-secondary mb-3 font-secondary text-xl font-bold">{{ i18n "makerspace_tools_for_all" }}</h3>
-        <p class="text-gray-dark">{{ i18n "makerspace_tools_for_all_desc" }}</p>
-      </div>
-      <div class="flex flex-col items-center text-center rounded-[10px] bg-surface p-8 shadow-sm">
-        <div class="mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-accent/10">
-          <i class="fa-solid fa-lightbulb text-accent text-2xl"></i>
-        </div>
-        <h3 class="text-secondary mb-3 font-secondary text-xl font-bold">{{ i18n "makerspace_learn_and_create" }}</h3>
-        <p class="text-gray-dark">{{ i18n "makerspace_learn_and_create_desc" }}</p>
-      </div>
+      {{ $sharedWorkshop := dict "icon" "warehouse" "title" "makerspace_shared_workshop" "description" "makerspace_shared_workshop_desc" }}
+      {{ partial "icon-card.html" $sharedWorkshop }}
+      {{ $toolsForAll := dict "icon" "gears" "title" "makerspace_tools_for_all" "description" "makerspace_tools_for_all_desc" }}
+      {{ partial "icon-card.html" $toolsForAll }}
+      {{ $learnAndCreate := dict "icon" "lightbulb" "title" "makerspace_learn_and_create" "description" "makerspace_learn_and_create_desc" }}
+      {{ partial "icon-card.html" $learnAndCreate }}
     </div>
   </div>
 </section>
