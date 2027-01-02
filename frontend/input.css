@@ -62,7 +62,7 @@
     @apply text-base leading-relaxed text-gray-dark;
   }
   
-  .page-content > p:first-child {
+  .page-content:not(.letter) > p:first-child {
     @apply text-lg italic text-gray-dark/80 mb-10 border-l-4 border-accent pl-5;
   }
   
