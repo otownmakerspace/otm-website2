@@ -1,0 +1,18 @@
+<section class="py-16">
+  <div class="container mx-auto px-4">
+    {{ with .page.Title }}
+      <h1 class="text-secondary mb-8 text-center font-secondary text-4xl font-bold xl:text-6xl">{{ . }}</h1>
+    {{ end }}
+    {{ with .page.Date }}
+      <p class="mb-8 text-center text-secondary-2">{{ .Format "January 2, 2006" }}</p>
+    {{ end }}
+    {{ with .page.Params.description }}
+      <p class="mx-auto mb-16 text-center text-gray-dark xl:max-w-[50%]">{{ . }}</p>
+    {{ end }}
+    {{ with .page.Content }}
+      <div class="{{ $.contentClass }} mx-auto max-w-4xl">
+        {{ . }}
+      </div>
+    {{ end }}
+  </div>
+</section>
