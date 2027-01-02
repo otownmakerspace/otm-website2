@@ -15,7 +15,7 @@
 {{ $sectionTitle := "" }}
 {{ if .Params.section }}
   {{ $siblings = where $section.Pages.ByWeight "Params.section" .Params.section }}
-  {{ $sectionTitle = .Params.section }}
+  {{ $sectionTitle = partial "func/section-title.html" .Params.section }}
 {{ else }}
   {{ $siblings = $section.Pages.ByWeight }}
   {{ $sectionTitle = $section.Title }}

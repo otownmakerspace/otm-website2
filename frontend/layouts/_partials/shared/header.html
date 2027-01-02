@@ -117,7 +117,7 @@
                             <a href="{{ $waPage.RelPermalink }}" class="block px-4 py-2 text-sm font-semibold text-secondary hover:bg-primary hover:text-accent duration-200">{{ $waPage.Title }}</a>
                             <div class="my-1 border-t border-gray-200"></div>
                             {{ end }}
-                            {{ $workAreas := sort (where site.RegularPages "Params.section" "Work Areas") "Weight" }}
+                            {{ $workAreas := sort (where site.RegularPages "Params.section" "work_areas") "Weight" }}
                             {{ range $workAreas }}
                             <a href="{{ .RelPermalink }}" class="block px-4 py-2 text-sm text-gray-dark hover:bg-primary hover:text-accent duration-200">
                               {{ .Title }}
@@ -276,7 +276,7 @@
               </svg>
             </button>
             <div id="mobileWaPages" class="hidden pl-6 flex flex-col gap-1">
-              {{ $workAreas := sort (where site.RegularPages "Params.section" "Work Areas") "Weight" }}
+              {{ $workAreas := sort (where site.RegularPages "Params.section" "work_areas") "Weight" }}
               {{ range $workAreas }}
               <a href="{{ .RelPermalink }}" class="block py-1.5 text-sm text-gray-dark hover:text-accent duration-200">{{ .Title }}</a>
               {{ end }}

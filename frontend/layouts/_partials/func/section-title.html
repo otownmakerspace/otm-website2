@@ -1,0 +1,5 @@
+{{- $title := i18n . -}}
+{{- if not $title -}}
+  {{- errorf "section %q has no translation in i18n for %s" . site.Language.Lang -}}
+{{- end -}}
+{{- return $title -}}

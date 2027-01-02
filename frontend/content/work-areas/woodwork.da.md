@@ -1,7 +1,7 @@
 ---
 title: "Træværksted"
 description: "Træværksted hos O'Town Makerspace i Odense med stationære maskiner og håndværktøj til møbler, kunst og gør-det-selv-projekter."
-section: "Work Areas"
+section: "work_areas"
 weight: 70
 gallery: "images/workspace/woodworking"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Syning"
-section: "Work Areas"
+section: "work_areas"
 weight: 50
 draft: true
 gallery: "images/workspace/sewing"

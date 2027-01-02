@@ -91,8 +91,20 @@ other = "Full workspace access"
 [supportive_community]
 other = "Supportive community"
 
-[explore_space]
-other = "Explore Space"
+[jump_nav_label]
+other = "Jump to a question"
+
+[jump_what_is]
+other = "What is it?"
+
+[jump_what_can_i_do]
+other = "What can I make?"
+
+[jump_who_can_join]
+other = "Who can join?"
+
+[jump_how_do_i_join]
+other = "How do I join?"
 
 [3d_print]
 other = "3D Print"
@@ -137,6 +149,83 @@ other = "Learn, Create, Repeat"
 [makerspace_learn_and_create_desc]
 other = "Whether you're a complete beginner or a seasoned maker, this is a place where you can pick up new skills, experiment freely, and turn your ideas into reality with your own hands — with people around who share the same passion for learning and making things."
 
+# ── What Can I Do at a Makerspace ──
+[what_can_i_do]
+other = "What Can I Do at a Makerspace?"
+
+[what_can_i_do_desc]
+other = "From a first prototype to a finished piece of furniture: here is what members make with the workshops at O'Town Makerspace."
+
+[what_can_i_do_print]
+other = "3D Print Your Designs"
+
+[what_can_i_do_print_desc]
+other = "Print prototypes, product designs and creative projects on several 3D printers."
+
+[what_can_i_do_laser]
+other = "Laser Cut and Engrave"
+
+[what_can_i_do_laser_desc]
+other = "Cut and engrave wood, acrylic, leather, cardboard and more on a 100 W laser cutter with a 120 × 80 cm bed."
+
+[what_can_i_do_cnc]
+other = "Mill with the CNC"
+
+[what_can_i_do_cnc_desc]
+other = "Mill, route and carve signs, parts and prototypes with precision on the Stepcraft 480 CNC machine."
+
+[what_can_i_do_wood]
+other = "Build in Wood"
+
+[what_can_i_do_wood_desc]
+other = "Make furniture, art pieces and DIY projects with stationary machines and hand tools."
+
+[what_can_i_do_metal]
+other = "Work with Metal"
+
+[what_can_i_do_metal_desc]
+other = "Cut, drill, weld and finish metal, whether you are a beginner or an experienced maker."
+
+[what_can_i_do_electronics]
+other = "Build and Repair Electronics"
+
+[what_can_i_do_electronics_desc]
+other = "Solder circuits and build or repair electronics with microcontrollers, motors and components."
+
+[what_can_i_do_own_project]
+other = "Bring Your Own Project"
+
+[what_can_i_do_own_project_desc]
+other = "Got an idea that fits none of the above? The main area's large worktables and shared hand tools are open for any project, as long as it follows the Terms of Membership."
+
+[what_can_i_do_see_area]
+other = "See the work area"
+
+# ── Who Can Join a Makerspace ──
+[who_can_join]
+other = "Who Can Join a Makerspace?"
+
+[who_can_join_desc]
+other = "A makerspace is for anyone who wants to learn, build, or create. Here is who can become a member of O'Town Makerspace."
+
+[who_can_join_adults]
+other = "Anyone 18 or Over"
+
+[who_can_join_adults_desc]
+other = "Membership is open to anyone aged 18 or over who supports the purpose of the association."
+
+[who_can_join_under_18]
+other = "Under 18?"
+
+[who_can_join_under_18_desc]
+other = "The board can grant membership to someone under 18 on a case-by-case basis, with any conditions it finds appropriate."
+
+[who_can_join_beginners]
+other = "No Experience Needed"
+
+[who_can_join_beginners_desc]
+other = "Complete beginners and seasoned makers are equally welcome. You get an introduction to the space before you start, and members help each other learn."
+
 # ── Home Page Sections ──
 [our_story]
 other = "Our Story"
@@ -177,8 +266,17 @@ other = "Community"
 [community_desc]
 other = "Be part of an energetic community where you can learn, share knowledge, and collaborate with others."
 
-[tldr_how_to_get_started]
-other = "How to Get Started"
+[how_do_i_join]
+other = "How Do I Join?"
+
+[how_do_i_join_desc]
+other = "Becoming a member takes four steps, starting with a visit to the makerspace."
+
+[how_do_i_join_sign_up]
+other = "Sign Up"
+
+[how_do_i_join_guide]
+other = "Read the First Steps Guide"
 
 [step_open_house]
 other = "Visit an Open House"
@@ -312,6 +410,9 @@ other = "Introduction"
 
 [welcome]
 other = "Welcome"
+
+[legal_and_policy]
+other = "Legal & Policy"
 
 [team]
 other = "Team"

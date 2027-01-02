@@ -3,32 +3,86 @@
 {{ partial "bento-workspace.html" . }}
 
 <!-- What is a Makerspace -->
-<section class="py-16 xl:py-24">
+<section id="what-is-a-makerspace" class="scroll-mt-24 py-16 xl:py-24">
   <div class="container mx-auto px-4">
     <h2 class="text-secondary mb-6 text-center font-secondary text-3xl font-bold xl:text-5xl">{{ i18n "what_is_a_makerspace" }}</h2>
     <p class="mx-auto mb-12 max-w-3xl text-center text-lg text-gray-dark xl:text-xl">{{ i18n "what_is_a_makerspace_desc" }}</p>
     <div class="grid gap-8 xl:grid-cols-3">
-      <div class="flex flex-col items-center text-center rounded-[10px] bg-surface p-8 shadow-sm">
-        <div class="mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-accent/10">
-          <i class="fa-solid fa-warehouse text-accent text-2xl"></i>
-        </div>
-        <h3 class="text-secondary mb-3 font-secondary text-xl font-bold">{{ i18n "makerspace_shared_workshop" }}</h3>
-        <p class="text-gray-dark">{{ i18n "makerspace_shared_workshop_desc" }}</p>
-      </div>
-      <div class="flex flex-col items-center text-center rounded-[10px] bg-surface p-8 shadow-sm">
-        <div class="mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-accent/10">
-          <i class="fa-solid fa-gears text-accent text-2xl"></i>
-        </div>
-        <h3 class="text-secondary mb-3 font-secondary text-xl font-bold">{{ i18n "makerspace_tools_for_all" }}</h3>
-        <p class="text-gray-dark">{{ i18n "makerspace_tools_for_all_desc" }}</p>
-      </div>
-      <div class="flex flex-col items-center text-center rounded-[10px] bg-surface p-8 shadow-sm">
-        <div class="mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-accent/10">
-          <i class="fa-solid fa-lightbulb text-accent text-2xl"></i>
-        </div>
-        <h3 class="text-secondary mb-3 font-secondary text-xl font-bold">{{ i18n "makerspace_learn_and_create" }}</h3>
-        <p class="text-gray-dark">{{ i18n "makerspace_learn_and_create_desc" }}</p>
-      </div>
+      {{ $sharedWorkshop := dict "icon" "warehouse" "title" "makerspace_shared_workshop" "description" "makerspace_shared_workshop_desc" }}
+      {{ partial "icon-card.html" $sharedWorkshop }}
+      {{ $toolsForAll := dict "icon" "gears" "title" "makerspace_tools_for_all" "description" "makerspace_tools_for_all_desc" }}
+      {{ partial "icon-card.html" $toolsForAll }}
+      {{ $learnAndCreate := dict "icon" "lightbulb" "title" "makerspace_learn_and_create" "description" "makerspace_learn_and_create_desc" }}
+      {{ partial "icon-card.html" $learnAndCreate }}
+    </div>
+  </div>
+</section>
+
+<!-- What Can I Do at a Makerspace -->
+<section id="what-can-i-do" class="scroll-mt-24 bg-primary py-16 xl:py-24">
+  <div class="container mx-auto px-4">
+    <h2 class="text-secondary mb-6 text-center font-secondary text-3xl font-bold xl:text-5xl">{{ i18n "what_can_i_do" }}</h2>
+    <p class="mx-auto mb-12 max-w-3xl text-center text-lg text-gray-dark xl:text-xl">{{ i18n "what_can_i_do_desc" }}</p>
+    {{ $print := dict "icon" "cube" "title" "what_can_i_do_print" "description" "what_can_i_do_print_desc" "url" "/work-areas/3dprint/" }}
+    {{ $laser := dict "icon" "crosshairs" "title" "what_can_i_do_laser" "description" "what_can_i_do_laser_desc" "url" "/work-areas/laser/" }}
+    {{ $cnc := dict "icon" "gears" "title" "what_can_i_do_cnc" "description" "what_can_i_do_cnc_desc" "url" "/work-areas/cnc/" }}
+    {{ $wood := dict "icon" "hammer" "title" "what_can_i_do_wood" "description" "what_can_i_do_wood_desc" "url" "/work-areas/woodwork/" }}
+    {{ $metal := dict "icon" "fire-flame-curved" "title" "what_can_i_do_metal" "description" "what_can_i_do_metal_desc" "url" "/work-areas/metal/" }}
+    {{ $electronics := dict "icon" "microchip" "title" "what_can_i_do_electronics" "description" "what_can_i_do_electronics_desc" "url" "/work-areas/electronics/" }}
+    {{ $activities := slice $print $laser $cnc $wood $metal $electronics }}
+    <div class="grid gap-8 md:grid-cols-2 xl:grid-cols-3">
+      {{ range $activities }}
+        {{ partial "link-card.html" . }}
+      {{ end }}
+    </div>
+    {{ $ownProject := dict "icon" "puzzle-piece" "title" "what_can_i_do_own_project" "description" "what_can_i_do_own_project_desc" "url" "/work-areas/main-area/" }}
+    <div class="mx-auto mt-8 grid max-w-xl">
+      {{ partial "link-card.html" $ownProject }}
+    </div>
+  </div>
+</section>
+
+<!-- Who Can Join a Makerspace -->
+<section id="who-can-join" class="scroll-mt-24 py-16 xl:py-24">
+  <div class="container mx-auto px-4">
+    <h2 class="text-secondary mb-6 text-center font-secondary text-3xl font-bold xl:text-5xl">{{ i18n "who_can_join" }}</h2>
+    <p class="mx-auto mb-12 max-w-3xl text-center text-lg text-gray-dark xl:text-xl">{{ i18n "who_can_join_desc" }}</p>
+    <div class="grid gap-8 xl:grid-cols-3">
+      {{ $adults := dict "icon" "user-check" "title" "who_can_join_adults" "description" "who_can_join_adults_desc" }}
+      {{ partial "icon-card.html" $adults }}
+      {{ $underEighteen := dict "icon" "child" "title" "who_can_join_under_18" "description" "who_can_join_under_18_desc" }}
+      {{ partial "icon-card.html" $underEighteen }}
+      {{ $beginners := dict "icon" "seedling" "title" "who_can_join_beginners" "description" "who_can_join_beginners_desc" }}
+      {{ partial "icon-card.html" $beginners }}
+    </div>
+  </div>
+</section>
+
+<!-- How Do I Join -->
+<section id="how-do-i-join" class="scroll-mt-24 bg-primary py-16 xl:py-24">
+  <div class="container mx-auto px-4">
+    <h2 class="text-secondary mb-6 text-center font-secondary text-3xl font-bold xl:text-5xl">{{ i18n "how_do_i_join" }}</h2>
+    <p class="mx-auto mb-12 max-w-3xl text-center text-lg text-gray-dark xl:text-xl">{{ i18n "how_do_i_join_desc" }}</p>
+    {{ $openHouse := dict "icon" "door-open" "title" "step_open_house" "description" "step_open_house_desc" }}
+    {{ $introduction := dict "icon" "handshake" "title" "step_introduction" "description" "step_introduction_desc" }}
+    {{ $documents := dict "icon" "file-lines" "title" "step_documents" "description" "step_documents_desc" }}
+    {{ $signUp := dict "icon" "user-plus" "title" "step_sign_up" "description" "step_sign_up_desc" }}
+    {{ $joinSteps := slice $openHouse $introduction $documents $signUp }}
+    <ol class="grid gap-6 xl:grid-cols-4">
+      {{ range $index, $step := $joinSteps }}
+        <li class="flex flex-col items-center text-center rounded-[10px] bg-surface p-8 shadow-sm">
+          <div class="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-accent text-white font-secondary text-xl font-bold">{{ add $index 1 }}</div>
+          <i class="fa-solid fa-{{ $step.icon }} text-accent mb-3 text-2xl"></i>
+          <h3 class="text-secondary mb-2 font-secondary text-lg font-bold">{{ i18n $step.title }}</h3>
+          <p class="text-gray-dark text-sm">{{ i18n $step.description }}</p>
+        </li>
+      {{ end }}
+    </ol>
+    {{ $signupDestination := dict "path" .Site.Params.memberSignupUrl "localize" true }}
+    {{ $signupHref := partial "func/members-href.html" $signupDestination }}
+    <div class="mt-12 flex flex-wrap justify-center gap-4">
+      <a href="{{ $signupHref }}" class="bg-accent hover:bg-accent-2 rounded-[10px] px-8 py-3 font-medium text-white duration-300">{{ i18n "how_do_i_join_sign_up" }}</a>
+      <a href="{{ "/getting-started/first-steps/" | relLangURL }}" class="border-accent text-accent hover:bg-accent rounded-[10px] border-2 px-8 py-3 font-medium duration-300 hover:text-white">{{ i18n "how_do_i_join_guide" }}</a>
     </div>
   </div>
 </section>
@@ -128,35 +182,6 @@
           <h3 class="text-secondary mb-2 font-secondary text-xl font-bold">{{ i18n "community" }}</h3>
           <p class="text-gray-dark">{{ i18n "community_desc" }}</p>
         </div>
-      </div>
-    </div>
-
-    {{/* Subsection: How to Get Started */}}
-    <h2 class="text-secondary mt-20 mb-12 text-center font-secondary text-3xl font-bold xl:text-5xl">{{ i18n "tldr_how_to_get_started" }}</h2>
-    <div class="mx-auto grid max-w-4xl gap-6 xl:grid-cols-4">
-      <div class="flex flex-col items-center text-center rounded-[10px] bg-surface p-8 shadow-sm">
-        <div class="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-accent text-white font-secondary text-xl font-bold">1</div>
-        <i class="fa-solid fa-door-open text-accent mb-3 text-2xl"></i>
-        <h3 class="text-secondary mb-2 font-secondary text-lg font-bold">{{ i18n "step_open_house" }}</h3>
-        <p class="text-gray-dark text-sm">{{ i18n "step_open_house_desc" }}</p>
-      </div>
-      <div class="flex flex-col items-center text-center rounded-[10px] bg-surface p-8 shadow-sm">
-        <div class="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-accent text-white font-secondary text-xl font-bold">2</div>
-        <i class="fa-solid fa-handshake text-accent mb-3 text-2xl"></i>
-        <h3 class="text-secondary mb-2 font-secondary text-lg font-bold">{{ i18n "step_introduction" }}</h3>
-        <p class="text-gray-dark text-sm">{{ i18n "step_introduction_desc" }}</p>
-      </div>
-      <div class="flex flex-col items-center text-center rounded-[10px] bg-surface p-8 shadow-sm">
-        <div class="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-accent text-white font-secondary text-xl font-bold">3</div>
-        <i class="fa-solid fa-file-lines text-accent mb-3 text-2xl"></i>
-        <h3 class="text-secondary mb-2 font-secondary text-lg font-bold">{{ i18n "step_documents" }}</h3>
-        <p class="text-gray-dark text-sm">{{ i18n "step_documents_desc" }}</p>
-      </div>
-      <div class="flex flex-col items-center text-center rounded-[10px] bg-surface p-8 shadow-sm">
-        <div class="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-accent text-white font-secondary text-xl font-bold">4</div>
-        <i class="fa-solid fa-user-plus text-accent mb-3 text-2xl"></i>
-        <h3 class="text-secondary mb-2 font-secondary text-lg font-bold">{{ i18n "step_sign_up" }}</h3>
-        <p class="text-gray-dark text-sm">{{ i18n "step_sign_up_desc" }}</p>
       </div>
     </div>
   </div>

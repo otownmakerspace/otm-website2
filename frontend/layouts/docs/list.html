@@ -11,8 +11,9 @@
     {{ range $section := $sections }}
       {{ $sectionDocs := where $allDocs "Params.section" $section }}
       {{ if $sectionDocs }}
+        {{ $sectionTitle := partial "func/section-title.html" $section }}
         <div class="mb-12">
-          <h2 class="text-secondary mb-6 font-secondary text-2xl font-bold">{{ $section }}</h2>
+          <h2 class="text-secondary mb-6 font-secondary text-2xl font-bold">{{ $sectionTitle }}</h2>
           <div class="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
             {{ range $sectionDocs }}
             <a href="{{ .RelPermalink }}" class="group flex items-center justify-center bg-surface rounded-[10px] border border-gray-200 p-6 hover:border-accent hover:shadow-md transition-all duration-200 text-center">

@@ -9,7 +9,7 @@ other = "Luk navigation"
 other = "Kom i gang"
 
 [work_areas]
-other = "Arbejdsområder"
+other = "Værksteder"
 
 [legal_documents]
 other = "Juridiske dokumenter"
@@ -91,8 +91,20 @@ other = "Fuld adgang til værkstedet"
 [supportive_community]
 other = "Et støttende fællesskab"
 
-[explore_space]
-other = "Udforsk rummet"
+[jump_nav_label]
+other = "Hop til et spørgsmål"
+
+[jump_what_is]
+other = "Hvad er det?"
+
+[jump_what_can_i_do]
+other = "Hvad kan jeg lave?"
+
+[jump_who_can_join]
+other = "Hvem kan blive medlem?"
+
+[jump_how_do_i_join]
+other = "Hvordan bliver jeg medlem?"
 
 [3d_print]
 other = "3D Print"
@@ -137,6 +149,83 @@ other = "Lær, skab, gentag"
 [makerspace_learn_and_create_desc]
 other = "Uanset om du er helt nybegynder eller erfaren maker, er det her et sted, hvor du kan lære nye færdigheder, eksperimentere frit og gøre dine idéer til virkelighed med dine egne hænder — med folk omkring dig der deler den samme passion for at lære og skabe ting."
 
+# ── What Can I Do at a Makerspace ──
+[what_can_i_do]
+other = "Hvad kan jeg lave i et makerspace?"
+
+[what_can_i_do_desc]
+other = "Fra den første prototype til et færdigt møbel: her er, hvad medlemmerne laver i værkstederne hos O'Town Makerspace."
+
+[what_can_i_do_print]
+other = "3D-print dine designs"
+
+[what_can_i_do_print_desc]
+other = "Print prototyper, produktdesign og kreative projekter på flere 3D-printere."
+
+[what_can_i_do_laser]
+other = "Laserskær og gravér"
+
+[what_can_i_do_laser_desc]
+other = "Skær og gravér træ, akryl, læder, pap og meget mere på en 100 W laserskærer med et arbejdsområde på 120 × 80 cm."
+
+[what_can_i_do_cnc]
+other = "Fræs med CNC'en"
+
+[what_can_i_do_cnc_desc]
+other = "Fræs og gravér skilte, dele og prototyper med præcision på Stepcraft 480 CNC-maskinen."
+
+[what_can_i_do_wood]
+other = "Byg i træ"
+
+[what_can_i_do_wood_desc]
+other = "Lav møbler, kunst og gør-det-selv-projekter med stationære maskiner og håndværktøj."
+
+[what_can_i_do_metal]
+other = "Arbejd med metal"
+
+[what_can_i_do_metal_desc]
+other = "Skær, bor, svejs og finbearbejd metal, uanset om du er begynder eller erfaren."
+
+[what_can_i_do_electronics]
+other = "Byg og reparér elektronik"
+
+[what_can_i_do_electronics_desc]
+other = "Lod kredsløb og byg eller reparér elektronik med mikrocontrollere, motorer og komponenter."
+
+[what_can_i_do_own_project]
+other = "Tag dit eget projekt med"
+
+[what_can_i_do_own_project_desc]
+other = "Har du en idé, der ikke passer ind ovenfor? Hovedområdets store arbejdsborde og fælles håndværktøj er åbne for ethvert projekt, så længe det følger medlemsvilkårene."
+
+[what_can_i_do_see_area]
+other = "Se værkstedet"
+
+# ── Who Can Join a Makerspace ──
+[who_can_join]
+other = "Hvem kan blive medlem af et makerspace?"
+
+[who_can_join_desc]
+other = "Et makerspace er for alle, der vil lære, bygge eller skabe. Her kan du se, hvem der kan blive medlem af O'Town Makerspace."
+
+[who_can_join_adults]
+other = "Alle over 18 år"
+
+[who_can_join_adults_desc]
+other = "Medlemskab er åbent for alle over 18 år, der støtter foreningens formål."
+
+[who_can_join_under_18]
+other = "Under 18?"
+
+[who_can_join_under_18_desc]
+other = "Bestyrelsen kan godkende medlemskab for personer under 18 år fra sag til sag, med de betingelser den finder passende."
+
+[who_can_join_beginners]
+other = "Ingen erfaring nødvendig"
+
+[who_can_join_beginners_desc]
+other = "Helt nye begyndere og erfarne makere er lige velkomne. Du får en introduktion til stedet, før du går i gang, og medlemmerne hjælper hinanden med at lære."
+
 # ── Home Page Sections ──
 [our_story]
 other = "Vores historie"
@@ -177,8 +266,17 @@ other = "Fællesskab"
 [community_desc]
 other = "Bliv en del af et energisk fællesskab, hvor du kan lære, dele viden og samarbejde med andre."
 
-[tldr_how_to_get_started]
-other = "Sådan kommer du i gang"
+[how_do_i_join]
+other = "Hvordan bliver jeg medlem?"
+
+[how_do_i_join_desc]
+other = "Du bliver medlem i fire trin, og det første er et besøg i makerspacet."
+
+[how_do_i_join_sign_up]
+other = "Tilmeld dig"
+
+[how_do_i_join_guide]
+other = "Læs guiden til de første skridt"
 
 [step_open_house]
 other = "Besøg et Åbent Hus"
@@ -313,6 +411,9 @@ other = "Introduktion"
 [welcome]
 other = "Velkommen"
 
+[legal_and_policy]
+other = "Regler & politikker"
+
 [team]
 other = "Hold"
 
@@ -376,7 +477,7 @@ other = "Vores lokation"
 other = "Hovedområde"
 
 [vt_work_areas]
-other = "Arbejdsområder"
+other = "Værksteder"
 
 [vt_utilities]
 other = "Faciliteter"
