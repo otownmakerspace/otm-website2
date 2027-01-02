@@ -205,8 +205,17 @@ other = "Community"
 [community_desc]
 other = "Be part of an energetic community where you can learn, share knowledge, and collaborate with others."
 
-[tldr_how_to_get_started]
-other = "How to Get Started"
+[how_do_i_join]
+other = "How Do I Join?"
+
+[how_do_i_join_desc]
+other = "Becoming a member takes four steps, starting with a visit to the makerspace."
+
+[how_do_i_join_sign_up]
+other = "Sign Up"
+
+[how_do_i_join_guide]
+other = "Read the First Steps Guide"
 
 [step_open_house]
 other = "Visit an Open House"

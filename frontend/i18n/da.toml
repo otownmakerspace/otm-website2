@@ -205,8 +205,17 @@ other = "Fællesskab"
 [community_desc]
 other = "Bliv en del af et energisk fællesskab, hvor du kan lære, dele viden og samarbejde med andre."
 
-[tldr_how_to_get_started]
-other = "Sådan kommer du i gang"
+[how_do_i_join]
+other = "Hvordan bliver jeg medlem?"
+
+[how_do_i_join_desc]
+other = "Du bliver medlem i fire trin, og det første er et besøg i makerspacet."
+
+[how_do_i_join_sign_up]
+other = "Tilmeld dig"
+
+[how_do_i_join_guide]
+other = "Læs guiden til de første skridt"
 
 [step_open_house]
 other = "Besøg et Åbent Hus"
