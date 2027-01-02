@@ -1,7 +1,7 @@
 ---
 title: "Main Area"
 description: "The open shared workspace at the heart of O'Town Makerspace in Odense: workbenches, hand tools and room to build, collaborate and socialise."
-section: "Work Areas"
+section: "work_areas"
 weight: 1
 gallery: "images/workspace/main_area"
 ---

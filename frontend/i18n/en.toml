@@ -402,6 +402,9 @@ other = "Introduction"
 [welcome]
 other = "Welcome"
 
+[legal_and_policy]
+other = "Legal & Policy"
+
 [team]
 other = "Team"
 
