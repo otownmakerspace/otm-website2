@@ -137,6 +137,34 @@ other = "Lær, skab, gentag"
 [makerspace_learn_and_create_desc]
 other = "Uanset om du er helt nybegynder eller erfaren maker, er det her et sted, hvor du kan lære nye færdigheder, eksperimentere frit og gøre dine idéer til virkelighed med dine egne hænder — med folk omkring dig der deler den samme passion for at lære og skabe ting."
 
+# ── Who Can Join a Makerspace ──
+[who_can_join]
+other = "Hvem kan blive medlem af et makerspace?"
+
+[who_can_join_desc]
+other = "Et makerspace er for alle, der vil lære, bygge eller skabe. Her kan du se, hvem der kan blive medlem af O'Town Makerspace."
+
+[who_can_join_adults]
+other = "Alle over 18 år"
+
+[who_can_join_adults_desc]
+other = "Medlemskab er åbent for alle over 18 år, der støtter foreningens formål."
+
+[who_can_join_under_18]
+other = "Under 18?"
+
+[who_can_join_under_18_desc]
+other = "Bestyrelsen kan godkende medlemskab for personer under 18 år fra sag til sag, med de betingelser den finder passende."
+
+[who_can_join_beginners]
+other = "Ingen erfaring nødvendig"
+
+[who_can_join_beginners_desc]
+other = "Helt nye begyndere og erfarne makere er lige velkomne. Du får en introduktion til stedet, før du går i gang, og medlemmerne hjælper hinanden med at lære."
+
+[who_can_join_rules_link]
+other = "Læs medlemsreglerne i vores vedtægter"
+
 # ── Home Page Sections ──
 [our_story]
 other = "Vores historie"

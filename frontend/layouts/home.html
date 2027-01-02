@@ -18,6 +18,25 @@
   </div>
 </section>
 
+<!-- Who Can Join a Makerspace -->
+<section class="bg-primary py-16 xl:py-24">
+  <div class="container mx-auto px-4">
+    <h2 class="text-secondary mb-6 text-center font-secondary text-3xl font-bold xl:text-5xl">{{ i18n "who_can_join" }}</h2>
+    <p class="mx-auto mb-12 max-w-3xl text-center text-lg text-gray-dark xl:text-xl">{{ i18n "who_can_join_desc" }}</p>
+    <div class="grid gap-8 xl:grid-cols-3">
+      {{ $adults := dict "icon" "user-check" "title" "who_can_join_adults" "description" "who_can_join_adults_desc" }}
+      {{ partial "icon-card.html" $adults }}
+      {{ $underEighteen := dict "icon" "child" "title" "who_can_join_under_18" "description" "who_can_join_under_18_desc" }}
+      {{ partial "icon-card.html" $underEighteen }}
+      {{ $beginners := dict "icon" "seedling" "title" "who_can_join_beginners" "description" "who_can_join_beginners_desc" }}
+      {{ partial "icon-card.html" $beginners }}
+    </div>
+    <p class="mt-10 text-center">
+      <a href="{{ "/docs/articles-of-association/" | relLangURL }}" class="text-accent font-medium underline">{{ i18n "who_can_join_rules_link" }}</a>
+    </p>
+  </div>
+</section>
+
 <!-- Story Section -->
 {{ with .Params.story }}
 <section class="bg-primary py-16">

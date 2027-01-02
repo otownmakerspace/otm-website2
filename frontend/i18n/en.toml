@@ -137,6 +137,34 @@ other = "Learn, Create, Repeat"
 [makerspace_learn_and_create_desc]
 other = "Whether you're a complete beginner or a seasoned maker, this is a place where you can pick up new skills, experiment freely, and turn your ideas into reality with your own hands — with people around who share the same passion for learning and making things."
 
+# ── Who Can Join a Makerspace ──
+[who_can_join]
+other = "Who Can Join a Makerspace?"
+
+[who_can_join_desc]
+other = "A makerspace is for anyone who wants to learn, build, or create. Here is who can become a member of O'Town Makerspace."
+
+[who_can_join_adults]
+other = "Anyone 18 or Over"
+
+[who_can_join_adults_desc]
+other = "Membership is open to anyone aged 18 or over who supports the purpose of the association."
+
+[who_can_join_under_18]
+other = "Under 18?"
+
+[who_can_join_under_18_desc]
+other = "The board can grant membership to someone under 18 on a case-by-case basis, with any conditions it finds appropriate."
+
+[who_can_join_beginners]
+other = "No Experience Needed"
+
+[who_can_join_beginners_desc]
+other = "Complete beginners and seasoned makers are equally welcome. You get an introduction to the space before you start, and members help each other learn."
+
+[who_can_join_rules_link]
+other = "Read the membership rules in our Articles of Association"
+
 # ── Home Page Sections ──
 [our_story]
 other = "Our Story"
