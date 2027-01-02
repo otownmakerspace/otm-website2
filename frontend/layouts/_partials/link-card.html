@@ -1,0 +1,5 @@
+{{ $href := .url | relLangURL }}
+<a href="{{ $href }}" class="flex flex-col items-center text-center rounded-[10px] bg-surface p-8 shadow-sm ring-accent transition-shadow duration-300 hover:shadow-md focus-visible:ring-2">
+  {{ partial "card-content.html" . }}
+  <span class="text-accent mt-4 font-medium underline">{{ i18n "what_can_i_do_see_area" }}</span>
+</a>

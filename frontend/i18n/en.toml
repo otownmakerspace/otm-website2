@@ -137,6 +137,58 @@ other = "Learn, Create, Repeat"
 [makerspace_learn_and_create_desc]
 other = "Whether you're a complete beginner or a seasoned maker, this is a place where you can pick up new skills, experiment freely, and turn your ideas into reality with your own hands — with people around who share the same passion for learning and making things."
 
+# ── What Can I Do at a Makerspace ──
+[what_can_i_do]
+other = "What Can I Do at a Makerspace?"
+
+[what_can_i_do_desc]
+other = "From a first prototype to a finished piece of furniture: here is what members make with the workshops at O'Town Makerspace."
+
+[what_can_i_do_print]
+other = "3D Print Your Designs"
+
+[what_can_i_do_print_desc]
+other = "Print prototypes, product designs and creative projects on several 3D printers."
+
+[what_can_i_do_laser]
+other = "Laser Cut and Engrave"
+
+[what_can_i_do_laser_desc]
+other = "Cut and engrave wood, acrylic, leather, cardboard and more on a 100 W laser cutter with a 120 × 80 cm bed."
+
+[what_can_i_do_cnc]
+other = "Mill with the CNC"
+
+[what_can_i_do_cnc_desc]
+other = "Mill, route and carve signs, parts and prototypes with precision on the Stepcraft 480 CNC machine."
+
+[what_can_i_do_wood]
+other = "Build in Wood"
+
+[what_can_i_do_wood_desc]
+other = "Make furniture, art pieces and DIY projects with stationary machines and hand tools."
+
+[what_can_i_do_metal]
+other = "Work with Metal"
+
+[what_can_i_do_metal_desc]
+other = "Cut, drill, weld and finish metal, whether you are a beginner or an experienced maker."
+
+[what_can_i_do_electronics]
+other = "Build and Repair Electronics"
+
+[what_can_i_do_electronics_desc]
+other = "Solder circuits and build or repair electronics with microcontrollers, motors and components."
+
+[what_can_i_do_own_project]
+other = "Bring Your Own Project"
+
+[what_can_i_do_own_project_desc]
+other = "Got an idea that fits none of the above? The main area's large worktables and shared hand tools are open for any project, as long as it follows the Terms of Membership."
+
+[what_can_i_do_see_area]
+other = "See the work area"
+
 # ── Who Can Join a Makerspace ──
 [who_can_join]
 other = "Who Can Join a Makerspace?"

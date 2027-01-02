@@ -18,8 +18,32 @@
   </div>
 </section>
 
-<!-- Who Can Join a Makerspace -->
+<!-- What Can I Do at a Makerspace -->
 <section class="bg-primary py-16 xl:py-24">
+  <div class="container mx-auto px-4">
+    <h2 class="text-secondary mb-6 text-center font-secondary text-3xl font-bold xl:text-5xl">{{ i18n "what_can_i_do" }}</h2>
+    <p class="mx-auto mb-12 max-w-3xl text-center text-lg text-gray-dark xl:text-xl">{{ i18n "what_can_i_do_desc" }}</p>
+    {{ $print := dict "icon" "cube" "title" "what_can_i_do_print" "description" "what_can_i_do_print_desc" "url" "/work-areas/3dprint/" }}
+    {{ $laser := dict "icon" "crosshairs" "title" "what_can_i_do_laser" "description" "what_can_i_do_laser_desc" "url" "/work-areas/laser/" }}
+    {{ $cnc := dict "icon" "gears" "title" "what_can_i_do_cnc" "description" "what_can_i_do_cnc_desc" "url" "/work-areas/cnc/" }}
+    {{ $wood := dict "icon" "hammer" "title" "what_can_i_do_wood" "description" "what_can_i_do_wood_desc" "url" "/work-areas/woodwork/" }}
+    {{ $metal := dict "icon" "fire-flame-curved" "title" "what_can_i_do_metal" "description" "what_can_i_do_metal_desc" "url" "/work-areas/metal/" }}
+    {{ $electronics := dict "icon" "microchip" "title" "what_can_i_do_electronics" "description" "what_can_i_do_electronics_desc" "url" "/work-areas/electronics/" }}
+    {{ $activities := slice $print $laser $cnc $wood $metal $electronics }}
+    <div class="grid gap-8 md:grid-cols-2 xl:grid-cols-3">
+      {{ range $activities }}
+        {{ partial "link-card.html" . }}
+      {{ end }}
+    </div>
+    {{ $ownProject := dict "icon" "puzzle-piece" "title" "what_can_i_do_own_project" "description" "what_can_i_do_own_project_desc" "url" "/work-areas/main-area/" }}
+    <div class="mx-auto mt-8 grid max-w-xl">
+      {{ partial "link-card.html" $ownProject }}
+    </div>
+  </div>
+</section>
+
+<!-- Who Can Join a Makerspace -->
+<section class="py-16 xl:py-24">
   <div class="container mx-auto px-4">
     <h2 class="text-secondary mb-6 text-center font-secondary text-3xl font-bold xl:text-5xl">{{ i18n "who_can_join" }}</h2>
     <p class="mx-auto mb-12 max-w-3xl text-center text-lg text-gray-dark xl:text-xl">{{ i18n "who_can_join_desc" }}</p>
@@ -38,7 +62,7 @@
 </section>
 
 <!-- How Do I Join -->
-<section class="py-16 xl:py-24">
+<section class="bg-primary py-16 xl:py-24">
   <div class="container mx-auto px-4">
     <h2 class="text-secondary mb-6 text-center font-secondary text-3xl font-bold xl:text-5xl">{{ i18n "how_do_i_join" }}</h2>
     <p class="mx-auto mb-12 max-w-3xl text-center text-lg text-gray-dark xl:text-xl">{{ i18n "how_do_i_join_desc" }}</p>
