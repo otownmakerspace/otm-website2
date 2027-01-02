@@ -226,9 +226,6 @@ other = "No Experience Needed"
 [who_can_join_beginners_desc]
 other = "Complete beginners and seasoned makers are equally welcome. You get an introduction to the space before you start, and members help each other learn."
 
-[who_can_join_rules_link]
-other = "Read the membership rules in our Articles of Association"
-
 # ── Home Page Sections ──
 [our_story]
 other = "Our Story"

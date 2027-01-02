@@ -226,9 +226,6 @@ other = "Ingen erfaring nødvendig"
 [who_can_join_beginners_desc]
 other = "Helt nye begyndere og erfarne makere er lige velkomne. Du får en introduktion til stedet, før du går i gang, og medlemmerne hjælper hinanden med at lære."
 
-[who_can_join_rules_link]
-other = "Læs medlemsreglerne i vores vedtægter"
-
 # ── Home Page Sections ──
 [our_story]
 other = "Vores historie"
